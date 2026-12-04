@@ -10,3 +10,9 @@ langchain-core>=1.0
 langchain-openai>=1.0
 langchain-classic>=1.0
 ipykernel>=7.0
+
+# EP3
+streamlit>=1.38.0
+plotly>=5.24.0
+pandas>=2.2.0
+psutil>=6.0.0
