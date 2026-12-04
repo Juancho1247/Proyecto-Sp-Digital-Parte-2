@@ -4,4 +4,4 @@ __pycache__/
 venv/
 
 # Salidas generadas por el agente al ejecutarlo
-datos_agente/
+#datos_agente/
